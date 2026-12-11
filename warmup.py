@@ -8,7 +8,6 @@ def sum_even(numbers: list) -> int:
             total += n
     return total
 
-
 class BankAccount:
     """A simple bank account class."""
 
